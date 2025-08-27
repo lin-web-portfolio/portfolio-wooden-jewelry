@@ -1,0 +1,163 @@
+@charset "UTF-8";
+
+body {
+  font-family: "Crimson Text", serif;
+  color: #000;
+  font-size: 16px; /*1rem*/
+}
+
+/* メインビジュアル */
+.mainvisual {
+  margin-top: 3rem;
+  text-align: center;
+  width: 100%;
+  overflow: hidden;
+}
+
+.mainvisual img {
+  width: 90vw;
+  display: block;
+  margin: 0 auto;
+}
+
+/*  ヘッダー */
+.header {
+  width: 90vw;
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+  padding: 1.5rem 0;
+  margin: 0 auto;
+}
+
+.header img {
+  width: 110px;
+}
+
+.header nav ul {
+  display: flex;
+  gap: 2rem;
+}
+
+.header nav ul li {
+  font-size: 1rem;
+  list-style: none;
+}
+
+.header a {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.header a:hover {
+  opacity: 0.3;
+}
+
+/* メイン */
+.main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2% 5%;
+}
+/* セクション共通 */
+section {
+  margin: 2rem 0;
+}
+/* コンセプト */
+#Concept {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.section-img {
+  width: 100%;
+  max-width: 482px;
+  height: auto;
+  object-fit: cover;
+}
+
+article {
+  flex: 1;
+  overflow-wrap: wrap;
+}
+
+article h2 {
+  font-size: 1.8rem;
+  font-weight: normal;
+  margin-bottom: 1rem;
+}
+
+article p {
+  margin-bottom: 1rem;
+}
+/* ワーク */
+#Work {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-direction: row-reverse;
+}
+/* フッター */
+footer {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2% 5%;
+}
+
+footer img {
+  width: 110px;
+}
+
+/* sp */
+@media screen and (max-width: 767px) {
+  /* メインビジュアル */
+  .mainvisual {
+    margin-top: 0;
+  }
+
+  .mainvisual img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+  }
+  /*  ヘッダー */
+  .header {
+    gap: 2rem;
+    padding: 1rem 0;
+    margin: 0;
+  }
+  /* コンセプト */
+  #Concept {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-direction: column;
+  }
+  article h2 {
+    font-size: 1.2rem;
+    font-weight: normal;
+    margin-bottom: 0.5rem;
+  }
+
+  article p {
+    margin-bottom: 0.5rem;
+    font-size: 0.8rem;
+  }
+  /* ワーク */
+  #Work {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-direction: column;
+  }
+  /* フッター */
+  footer p {
+    font-size: 0.7rem;
+  }
+}
